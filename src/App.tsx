@@ -50,121 +50,103 @@ type ScriptureDB = Record<string, BibleVersions>;
 
 const initialScriptureDB: ScriptureDB = {
   
-  "1 Peter 5:7": {
-    "KJV": "Casting all your care upon him; for he careth for you.",
-    "NKJV": "casting all your care upon Him, for He cares for you.",
-    "NIV": "Cast all your anxiety on him because he cares for you.",
-    "ESV": "casting all your anxieties on him, because he cares for you.",
-    "AMP": "casting all your anxiety [all your worries, all your concerns, once and for all] on Him, for He cares about you [with deepest affection, and watches over you very carefully].",
-    "NLT": "Give all your worries and cares to God, for he cares about you."
+ "Deuteronomy 30:19": {
+    "KJV": "19 I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live:",
+    "NKJV": "19 I call heaven and earth as witnesses today against you, that I have set before you life and death, blessing and cursing; therefore choose life, that both you and your descendants may live;",
+    "NIV": "19 This day I call the heavens and the earth as witnesses against you that I have set before you life and death, blessings and curses. Now choose life, so that you and your children may live",
+    "ESV": "19 I call heaven and earth to witness against you today, that I have set before you life and death, blessing and curse. Therefore choose life, that you and your offspring may live,",
+    "AMP": "19 I call heaven and earth as witnesses against you today, that I have set before you life and death, the blessing and the curse; therefore, choose life that you and your descendants may live,",
+    "NLT": "19 “Today I have given you the choice between life and death, between blessings and curses. Now I call on heaven and earth to witness the choice you make. Oh, that you would choose life, so that you and your descendants might live!"
   },
-  "Psalm 8:4": {
-    "KJV": "What is man, that thou art mindful of him? and the son of man, that thou visitest him?",
-    "NKJV": "What is man that You are mindful of him, And the son of man that You visit him?",
-    "NIV": "what is mankind that you are mindful of them, human beings that you care for them?",
-    "ESV": "what is man that you are mindful of him, and the son of man that you care for him?",
-    "AMP": "What is man that You are mindful of him, And the son of [earthborn] man that You care for him?",
-    "NLT": "what are mere mortals that you should think about them, human beings that you should care for them?"
+  "Luke 10:38-42": {
+    "KJV": "38 Now it came to pass, as they went, that he entered into a certain village: and a certain woman named Martha received him into her house. 39 And she had a sister called Mary, which also sat at Jesus' feet, and heard his word. 40 But Martha was cumbered about much serving, and came to him, and said, Lord, dost thou not care that my sister hath left me to serve alone? bid her therefore that she help me. 41 And Jesus answered and said unto her, Martha, Martha, thou art careful and troubled about many things: 42 But one thing is needful: and Mary hath chosen that good part, which shall not be taken away from her.",
+    "NKJV": "38 Now it happened as they went that He entered into a certain village; and a certain woman named Martha welcomed Him into her house. 39 And she had a sister called Mary, who also sat at Jesus’ feet and heard His word. 40 But Martha was distracted with much serving, and she approached Him and said, “Lord, do You not care that my sister has left me to serve alone? Therefore tell her to help me.” 41 And Jesus answered and said to her, “Martha, Martha, you are worried and troubled about many things. 42 And one thing is needed, and Mary has chosen that good part, which will not be taken away from her.”",
+    "NIV": "38 As Jesus and his disciples were on their way, he came to a village where a woman named Martha opened her home to him. 39 She had a sister called Mary, who sat at the Lord’s feet listening to what he said. 40 But Martha was distracted by all the preparations that had to be made. She came to him and asked, “Lord, don’t you care that my sister has left me to do the work by myself? Tell her to help me!” 41 “Martha, Martha,” the Lord answered, “you are worried and upset about many things, 42 but few things are needed—or indeed only one. Mary has chosen what is better, and it will not be taken away from her.”",
+    "ESV": "38 Now as they went on their way, Jesus entered a village. And a woman named Martha welcomed him into her house. 39 And she had a sister called Mary, who sat at the Lord's feet and listened to his teaching. 40 But Martha was distracted with much serving. And she went up to him and said, “Lord, do you not care that my sister has left me to serve alone? Tell her then to help me.” 41 But the Lord answered her, “Martha, Martha, you are anxious and troubled about many things, 42 but one thing is necessary. Mary has chosen the good portion, which will not be taken away from her.”",
+    "AMP": "38 Now while they were on their way, it occurred that Jesus entered a certain village, and a woman named Martha received and welcomed Him into her house. 39 And she had a sister named Mary, who seated herself at the Lord’s feet and was listening to His teaching. 40 But Martha [overoccupied with much serving] was distracted with much bustling about, and she came up to Him and said, Lord, is it nothing to You that my sister has left me to serve alone? Tell her then to help me [to lend a hand and do her part]! 41 But the Lord replied to her by saying, Martha, Martha, you are anxious and troubled about many things; 42 There is need of only one thing or a few things. Mary has chosen the good portion [that which is to her advantage], which shall not be taken away from her.",
+    "NLT": "38 As Jesus and the disciples continued on their journey, they came to a certain village where a woman named Martha welcomed them into her home. 39 Her sister, Mary, sat at the Lord’s feet, listening to what he taught. 40 But Martha was distracted by the big dinner she was preparing. She came to Jesus and said, “Lord, doesn’t it seem unfair to you that my sister just sits here while I do all the work? Tell her to come and help me.” 41 But the Lord said to her, “My dear Martha, you are worried and upset over all these details! 42 There is only one thing worth being concerned about. Mary has chosen what is better, and it will not be taken away from her.”"
   },
-  "Jeremiah 29:11": {
-    "KJV": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.",
-    "NKJV": "For I know the thoughts that I think toward you, says the LORD, thoughts of peace and not of evil, to give you a future and a hope.",
-    "NIV": "'For I know the plans I have for you,' declares the LORD, 'plans to prosper you and not to harm you, plans to give you hope and a future.'",
-    "ESV": "For I know the plans I have for you, declares the LORD, plans for welfare and not for evil, to give you a future and a hope.",
-    "AMP": "‘For I know the plans and thoughts that I have for you,’ says the LORD, ‘plans for peace and well-being and not for disaster, to give you a future and a hope.’",
-    "NLT": "'For I know the plans I have for you,' says the LORD. 'They are plans for good and not for disaster, to give you a future and a hope.'"
+  "Matthew 25:34": {
+    "KJV": "34 Then shall the King say unto them on his right hand, Come, ye blessed of my Father, inherit the kingdom prepared for you from the foundation of the world:",
+    "NKJV": "34 Then the King will say to those on His right hand, ‘Come, you blessed of My Father, inherit the kingdom prepared for you from the foundation of the world:",
+    "NIV": "34 “Then the King will say to those on his right, ‘Come, you who are blessed by my Father; take your inheritance, the kingdom prepared for you since the creation of the world.",
+    "ESV": "34 Then the King will say to those on his right, ‘Come, you who are blessed by my Father, inherit the kingdom prepared for you from the foundation of the world.",
+    "AMP": "34 “Then the King will say to those on His right, ‘Come, you blessed of My Father [you favored of God, appointed to eternal salvation], inherit the kingdom prepared for you from the foundation of the world.",
+    "NLT": "34 “Then the King will say to those on his right, ‘Come, you who are blessed by my Father, inherit the Kingdom prepared for you from the creation of the world."
+  },
+  "Matthew 25:41": {
+    "KJV": "41 Then shall he say also unto them on the left hand, Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels:",
+    "NKJV": "41 “Then He will also say to those on the left hand, ‘Depart from Me, you cursed, into the everlasting fire prepared for the devil and his angels:",
+    "NIV": "41 “Then he will say to those on his left, ‘Depart from me, you who are cursed, into the eternal fire prepared for the devil and his angels.",
+    "ESV": "41 “Then he will say to those on his left, ‘Depart from me, you cursed, into the eternal fire prepared for the devil and his angels.",
+    "AMP": "41 “Then He will say to those on His left, ‘Depart from Me, you cursed, into the eternal fire which has been prepared for the devil and his angels;",
+    "NLT": "41 “Then the King will turn to those on the left and say, ‘Away with you, you cursed ones, into the eternal fire prepared for the devil and his angels."
+  },
+  "John 14:6": {
+    "KJV": "6 Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.",
+    "NKJV": "6 Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father except through Me.",
+    "NIV": "6 Jesus answered, “I am the way and the truth and the life. No one comes to the Father except through me.",
+    "ESV": "6 Jesus said to him, “I am the way, and the truth, and the life. No one comes to the Father except through me.",
+    "AMP": "6 Jesus said to him, “I am the [only] Way to God and the [real] Truth and the [real] Life; no one comes to the Father except through Me.",
+    "NLT": "6 Jesus told him, “I am the way, the truth, and the life. No one can come to the Father except through me."
   },
   "John 3:16": {
-    "KJV": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
-    "NKJV": "For God so loved the world that He gave His only begotten Son, that whoever believes in Him should not perish but have everlasting life.",
-    "NIV": "For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.",
-    "ESV": "For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.",
-    "AMP": "For God so [greatly] loved and dearly prized the world, that He [even] gave His [One and] unique Son, so that whoever believes will trust in Him shall not perish, but have eternal life.",
-    "NLT": "For this is how God loved the world: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life."
+    "KJV": "16 For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
+    "NKJV": "16 For God so loved the world that He gave His only begotten Son, that whoever believes in Him should not perish but have everlasting life.",
+    "NIV": "16 For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.",
+    "ESV": "16 “For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.",
+    "AMP": "16 “For God so [greatly] loved and dearly prized the world, that He [even] gave His [One and] only begotten Son, so that whoever believes and trusts in Him [as Savior] shall not perish, but have eternal life.",
+    "NLT": "16 “For this is how God loved the world: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life."
   },
-  "Numbers 11:4-6": {
-    "KJV": "4 And the mixt multitude that was among them fell a lusting: and the children of Israel also wept again, and said, Who shall give us flesh to eat? 5 We remember the fish, which we did eat in Egypt freely; the cucumbers, and the melons, and the leeks, and the onions, and the garlick: 6 But now our soul is dried away: there is nothing at all, beside this manna, before our eyes.",
-    "NKJV": "4 Now the mixed multitude who were among them yielded to intense craving; so the children of Israel also wept again and said: 'Who will give us meat to eat? 5 We remember the fish which we ate freely in Egypt, the cucumbers, the melons, the leeks, the onions, and the garlic; 6 but now our whole being is dried up; there is nothing at all except this manna before our eyes!'",
-    "NIV": "4 The rabble with them began to crave other food, and again the Israelites started wailing and said, 'If only we had meat to eat! 5 We remember the fish we ate in Egypt at no cost—also the cucumbers, melons, leeks, onions and garlic. 6 But now we have lost our appetite; we never see anything but this manna!'",
-    "ESV": "4 Now the rabble that was among them had a strong craving. And the people of Israel also wept again and said, 'Oh that we had meat to eat! 5 We remember the fish we ate in Egypt that cost nothing, the cucumbers, the melons, the leeks, the onions, and the garlic. 6 But now our strength is dried up, and there is nothing at all but this manna to look at.'",
-    "AMP": "4 The rabble among them had a strong craving [for other food], and the Israelites wept again and said, 'Who will give us meat to eat? 5 We remember the fish we ate freely and without cost in Egypt, the cucumbers, the melons, the leeks, the onions, and the garlic; 6 but now our appetite is gone. There is nothing at all [to look at] except this manna.'",
-    "NLT": "4 Then the foreign rabble who were traveling with the Israelites began to crave the good things of Egypt. And the people of Israel also began to complain. 'Oh, for some meat!' they wailed. 5 'We remember the fish we used to eat for free in Egypt. And we had all the cucumbers, melons, leeks, onions, and garlic we wanted. 6 But now our appetites are gone. All we ever see is this manna!'"
-  },
-  
-  "Numbers 11:10-15": {
-    "KJV": "10 Then Moses heard the people weep throughout their families, every man in the door of his tent: and the anger of the LORD was kindled greatly; Moses also was displeased. 11 And Moses said unto the LORD, Wherefore hast thou afflicted thy servant? and wherefore have I not found favour in thy sight, that thou layest the burden of all this people upon me? 12 Have I conceived all this people? have I begotten them, that thou shouldest say unto me, Carry them in thy bosom, as a nursing father beareth the sucking child, unto the land which thou swarest unto their fathers? 13 Whence should I have flesh to give unto all this people? for they weep unto me, saying, Give us flesh, that we may eat. 14 I am not able to bear all this people alone, because it is too heavy for me. 15 And if thou deal thus with me, kill me, I pray thee, out of hand, if I have found favour in thy sight; and let me not see my wretchedness.",
-    "NKJV": "10 Then Moses heard the people weeping throughout their families, everyone at the door of his tent; and the anger of the LORD was greatly aroused; Moses also was displeased. 11 So Moses said to the LORD, 'Why have You afflicted Your servant? And why have I not found favor in Your sight, that You have laid the burden of all these people on me? 12 Did I conceive all these people? Did I beget them, that You should say to me, \"Carry them in your bosom, as a guardian carries a nursing child,\" to the land which You swore to their fathers? 13 Where am I to get meat to give to all these people? For they weep all over me, saying, \"Give us meat, that we may eat.\" 14 I am not able to bear all these people alone, because the burden is too heavy for me. 15 If You treat me like this, please kill me here and now—if I have found favor in Your sight—and do not let me see my wretchedness!'",
-    "NIV": "10 Moses heard the people of every family wailing at the entrance to their tents. The Lord became exceedingly angry, and Moses was troubled. 11 He asked the Lord, 'Why have you brought this trouble on your servant? What have I done to displease you that you put the burden of all these people on me? 12 Did I conceive all these people? Did I give them birth? Why do you tell me to carry them in my arms, as a nurse carries an infant, to the land you promised on oath to their ancestors? 13 Where can I get meat for all these people? They keep wailing to me, \"Give us meat to eat!\" 14 I cannot carry all these people by myself; the burden is too heavy for me. 15 If this is how you are going to treat me, please go ahead and kill me—if I have found favor in your eyes—and do not let me face my ruin.'",
-    "ESV": "10 Moses heard the people weeping throughout their clans, everyone at the door of his tent. And the anger of the Lord blazed hotly, and Moses was displeased. 11 Moses said to the Lord, 'Why have you dealt ill with your servant? And why have I not found favor in your sight, that you lay the burden of all this people on me? 12 Did I conceive all this people? Did I give them birth, that you should say to me, \"Carry them in your bosom, as a nurse carries a nursing child,\" to the land that you swore to give their fathers? 13 Where am I to get meat to give to all this people? For they weep before me and say, \"Give us meat, that we may eat.\" 14 I am not able to carry all this people alone; the burden is too heavy for me. 15 If you will treat me like this, kill me at once, if I find favor in your sight, that I may not see my wretchedness.'",
-    "AMP": "10 Moses heard the people weeping throughout their families, everyone at the door of his tent; and the anger of the Lord was kindled greatly, and Moses was displeased. 11 So Moses said to the Lord, 'Why have You dealt so harshly with Your servant? And why have I not found favor in Your sight, that You have laid the burden of all this people on me? 12 Did I conceive all this people? Did I give birth to them, that You should say to me, \"Carry them in your bosom, as a nurse carries a nursing child,\" to the land which You swore to their fathers? 13 Where am I to get meat to give to all this people? For they weep before me, saying, \"Give us meat, that we may eat.\" 14 I am not able to carry all this people alone, because the burden is too heavy for me. 15 So if You are going to deal with me like this, please kill me at once, if I have found favor in Your sight, and do not let me see my wretchedness.'",
-    "NLT": "10 Moses heard all the families standing in the doorways of their tents weeping, and the Lord became extremely angry. Moses was also very aggravated. 11 And Moses said to the Lord, 'Why are you treating me, your servant, so harshly? Have mercy on me! Why are you laying the burden of all these people on me? 12 Did I give birth to them? Did I bring them into the world? Why do you tell me to carry them in my arms like a nurse carrying a baby? How can I carry them to the land you swore to give their ancestors? 13 Where am I supposed to get meat for all these people? They keep whining to me, saying, \"Give us meat to eat!\" 14 I can’t carry all these people by myself! The load is far too heavy. 15 If this is how you intend to treat me, just go ahead and kill me. Do me a favor and spare me this misery!'",
-   },
-  "Numbers 11:33": {
-    "KJV": "And while the flesh was yet between their teeth, ere it was chewed, the wrath of the LORD was kindled against the people, and the LORD smote the people with a very great plague.",
-    "NKJV": "But while the meat was still between their teeth, before it was chewed, the wrath of the LORD was aroused against the people, and the LORD struck the people with a very great plague.",
-    "NIV": "But while the meat was still between their teeth and before it could be consumed, the anger of the Lord burned against the people, and he struck them with a severe plague.",
-    "ESV": "While the meat was yet between their teeth, before it was consumed, the anger of the Lord was kindled against the people, and the Lord struck the people with a very great plague.",
-    "AMP": "While the meat was still between their teeth, before it was chewed, the anger of the Lord was kindled against the people, and the Lord struck the people with a very great plague.",
-    "NLT": "But while they were gorging themselves on the meat—while it was still in their mouths—the anger of the Lord blazed against the people, and he struck them with a severe plague."
-  },
-  "Numbers 11:10": {
-    "KJV": "Then Moses heard the people weep throughout their families, every man in the door of his tent: and the anger of the LORD was kindled greatly; Moses also was displeased.",
-    "NKJV": "Then Moses heard the people weeping throughout their families, everyone at the door of his tent; and the anger of the LORD was greatly aroused; Moses was also displeased.",
-    "NIV": "Moses heard the people of every family wailing at the entrance to their tents. The Lord became exceedingly angry, and Moses was troubled.",
-    "ESV": "Moses heard the people weeping throughout their clans, everyone at the door of his tent. And the anger of the Lord blazed hotly, and Moses was displeased.",
-    "AMP": "Moses heard the people weeping throughout their families, everyone at the door of his tent; and the anger of the Lord was kindled greatly, and Moses was displeased.",
-    "NLT": "Moses heard all the families standing in the doorways of their tents weeping, and the Lord became extremely angry. Moses was also very aggravated."
-  },
-  "Numbers 11:9": {
-    "KJV": "And when the dew fell upon the camp in the night, the manna fell upon it.",
-    "NKJV": "And when the dew fell on the camp in the night, the manna fell on it.",
-    "NIV": "When the dew settled on the camp at night, the manna also came down.",
-    "ESV": "When the dew fell upon the camp in the night, the manna fell with it.",
-    "AMP": "When the dew fell on the camp at night, the manna fell with it.",
-    "NLT": "The manna came down on the camp each night when the dew fell."
+  "Romans 6:23": {
+    "KJV": "23 For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.",
+    "NKJV": "23 For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord.",
+    "NIV": "23 For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord.",
+    "ESV": "23 For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.",
+    "AMP": "23 For the wages of sin is death, but the free gift of God [that is, His unearned, undeserved favor] is eternal life in Christ Jesus our Lord.",
+    "NLT": "23 For the wages of sin is death, but the free gift of God is eternal life through Christ Jesus our Lord."
   },
   "Luke 19:10": {
-    "KJV": "For the Son of man is come to seek and to save that which was lost.",
-    "NKJV": "for the Son of Man has come to seek and to save that which was lost.",
-    "NIV": "For the Son of Man came to seek and to save the lost.",
-    "ESV": "For the Son of Man came to seek and to save the lost.",
-    "AMP": "For the Son of Man has come to seek and to save that which was lost.",
-    "NLT": "For the Son of Man came to seek and to save those who are lost."
+    "KJV": "10 For the Son of man is come to seek and to save that which was lost.",
+    "NKJV": "10 for the Son of Man has come to seek and to save that which was lost.”",
+    "NIV": "10 For the Son of Man came to seek and to save the lost.”",
+    "ESV": "10 For the Son of Man came to seek and to save the lost.”",
+    "AMP": "10 For the Son of Man has come to seek and to save that which was lost.”",
+    "NLT": "10 For the Son of Man came to seek and to save those who are lost.”"
   },
-  "Luke 12:6-7": {
-    "KJV": "6 Are not five sparrows sold for two farthings, and not one of them is forgotten before God? 7 But even the very hairs of your head are all numbered. Fear not therefore: ye are of more value than many sparrows.",
-    "NKJV": "6 Are not five sparrows sold for two copper coins? And not one of them is forgotten before God. 7 But the very hairs of your head are all numbered. Do not fear therefore; you are of more value than many sparrows.",
-    "NIV": "6 Are not five sparrows sold for two pennies? Yet not one of them is forgotten by God. 7 Indeed, the very hairs of your head are all numbered. Don’t be afraid; you are worth more than many sparrows.",
-    "ESV": "6 Are not five sparrows sold for two pennies? And not one of them is forgotten before God. 7 Why, even the hairs of your head are all numbered. Fear not; you are of more value than many sparrows.",
-    "AMP": "6 Are not five sparrows sold for two copper coins? Yet not one of them is forgotten before God. 7 But even the very hairs of your head are all numbered. Do not be afraid; you are more valuable than many sparrows.",
-    "NLT": "6 What is the price of five sparrows—two copper coins? Yet God does not forget a single one of them. 7 And the very hairs on your head are all numbered. So don’t be afraid; you are more valuable to God than a whole flock of sparrows."
+  "John 9:4": {
+    "KJV": "4 I must work the works of him that sent me, while it is day: the night cometh, when no man can work.",
+    "NKJV": "4 I must work the works of Him who sent Me while it is day; the night is coming when no one can work.",
+    "NIV": "4 As long as it is day, we must do the works of him who sent me. Night is coming, when no one can work.",
+    "ESV": "4 We must work the works of him who sent me while it is day; night is coming, when no one can work.",
+    "AMP": "4 We must work the works of Him who sent Me while it is day; night is coming when no one can work.",
+    "NLT": "4 We must quickly carry out the tasks assigned us by the one who sent us. Night is coming, and then no one can work."
   },
-  "1 Kings 17:8-16": {
-    "KJV": "8 And the word of the LORD came unto him, saying, 9 Arise, get thee to Zarephath, which belongeth to Zidon, and dwell there: behold, I have commanded a widow woman there to sustain thee. 10 So he arose and went to Zarephath. And when he came to the gate of the city, behold, the widow woman was there gathering of sticks: and he called to her, and said, Fetch me, I pray thee, a little water in a vessel, that I may drink. 11 And as she was going to fetch it, he called to her, and said, Bring me, I pray thee, a morsel of bread in thine hand. 12 And she said, As the LORD thy God liveth, I have not a cake, but an handful of meal in a barrel, and a little oil in a cruse: and, behold, I am gathering two sticks, that I may go in and dress it for me and my son, that we may eat it, and die. 13 And Elijah said unto her, Fear not; go and do as thou hast said: but make me thereof a little cake first, and bring it unto me, and after make for thee and for thy son. 14 For thus saith the LORD God of Israel, The barrel of meal shall not waste, neither shall the cruse of oil fail, until the day that the LORD sendeth rain upon the earth. 15 And she went and did according to the saying of Elijah: and she, and he, and her house, did eat many days. 16 And the barrel of meal wasted not, neither did the cruse of oil fail, according to the word of the LORD, which he spake by Elijah.",
-    "NKJV": "8 Then the word of the LORD came to him, saying, 9 'Arise, go to Zarephath, which belongs to Sidon, and dwell there. See, I have commanded a widow there to provide for you.' 10 So he arose and went to Zarephath. And when he came to the gate of the city, indeed, a widow was there gathering sticks. And he called to her and said, 'Please bring me a little water in a cup, that I may drink.' 11 And as she was going to get it, he called to her and said, 'Please bring me a morsel of bread in your hand.' 12 So she said, 'As the LORD your God lives, I do not have bread, only a handful of flour in a bin, and a little oil in a jar; and see, I am gathering a couple of sticks that I may go in and prepare it for myself and my son, that we may eat it, and die.' 13 And Elijah said to her, 'Do not fear; go and do as you have said, but make me a small cake from it first, and bring it to me; and afterward make some for yourself and your son. 14 For thus says the LORD God of Israel: \"The bin of flour shall not be used up, nor shall the jar of oil run dry, until the day the LORD sends rain on the earth.\"' 15 So she went and did according to the word of Elijah; and she and he and her household ate for many days. 16 The bin of flour was not used up, nor did the jar of oil run dry, according to the word of the LORD which He spoke by Elijah.",
-    "NIV": "8 Then the word of the Lord came to him: 9 'Go at once to Zarephath in the region of Sidon and stay there. I have directed a widow there to supply you with food.' 10 So he went to Zarephath. When he came to the town gate, a widow was there gathering sticks. He called to her and said, 'Would you bring me a little water in a jar so I may have a drink?' 11 As she was going to get it, he called, 'And please bring me a piece of bread.' 12 'As surely as the Lord your God lives,' she replied, 'I don’t have any bread—only a handful of flour in a jar and a little olive oil in a jug. I am gathering a few sticks to take home and make a meal for myself and my son, so that we may eat it—and die.' 13 Elijah said to her, 'Don’t be afraid. Go home and do as you have said. But first make a small loaf of bread for me from what you have and bring it to me, and then make something for yourself and your son. 14 For this is what the Lord, the God of Israel, says: \"The jar of flour will not be used up and the jug of oil will not run dry until the day the Lord sends rain on the land.\"' 15 She went away and did as Elijah had told her. So there was food every day for Elijah and for the woman and her family. 16 For the jar of flour was not used up and the jug of oil did not run dry, in keeping with the word of the Lord spoken by Elijah.",
-    "ESV": "8 Then the word of the Lord came to him, 9 'Arise, go to Zarephath, which belongs to Sidon, and dwell there. Behold, I have commanded a widow there to feed you.' 10 So he arose and went to Zarephath. And when he came to the gate of the city, behold, a widow was there gathering sticks. And he called to her and said, 'Bring me a little water in a vessel, that I may drink.' 11 And as she was going to bring it, he called to her and said, 'Bring me a morsel of bread in your hand.' 12 And she said, 'As the Lord your God lives, I have nothing baked, only a handful of flour in a jar and a little oil in a jug. And now I am gathering a couple of sticks that I may go in and prepare it for myself and my son, that we may eat it and die.' 13 And Elijah said to her, 'Do not fear; go and do as you have said. But first make me a little cake of it and bring it to me, and afterward make something for yourself and your son. 14 For thus says the Lord, the God of Israel, \"The jar of flour shall not be spent, and the jug of oil shall not be empty, until the day that the Lord sends rain upon the earth.\"' 15 And she went and did as Elijah said. And she and he and her household ate for many days. 16 The jar of flour was not spent, neither did the jug of oil become empty, according to the word of the Lord that he spoke by Elijah.",
-    "AMP": "8 Then the word of the Lord came to him, saying, 9 'Arise, go to Zarephath, which belongs to Sidon, and stay there. Behold, I have commanded a widow there to provide for you.' 10 So he arose and went to Zarephath. When he came to the gate of the city, behold, a widow was there gathering sticks. He called to her and said, 'Please bring me a little water in a jar, so that I may drink.' 11 As she was going to get it, he called to her and said, 'Please bring me a piece of bread in your hand.' 12 But she said, 'As the Lord your God lives, I have no bread, only a handful of flour in the bowl and a little oil in the jar; and see, I am gathering a few sticks so that I may go in and prepare it for me and my son, so that we may eat it, and die.' 13 Elijah said to her, 'Do not fear; go and do as you have said. Just make me a little cake from it first and bring it to me, and afterward make some for yourself and for your son. 14 For this is what the Lord God of Israel says: \"The bowl of flour shall not be exhausted, nor shall the jar of oil be empty, until the day that the Lord sends rain on the face of the earth.\"' 15 So she went and did as Elijah told her; and she and he and her household ate for many days. 16 The bowl of flour was not exhausted, nor was the jar of oil empty, in accordance with the word of the Lord which He spoke through Elijah.",
-    "NLT": "8 Then the Lord said to Elijah, 9 'Go and live in the village of Zarephath, near the city of Sidon. I have instructed a widow there to feed you.' 10 So he went to Zarephath. As he arrived at the gates of the village, he saw a widow gathering sticks. He called out to her, 'Please bring me a little water in a cup.' 11 As she was going to get it, he called to her, 'Bring me a bite of bread, too.' 12 But she said, 'I swear by the Lord your God that I don’t have a single piece of bread in the house. And I have only a handful of flour left in the jar and a little cooking oil in the bottom of the jug. I was just gathering a few sticks to cook this last meal for myself and my son, and then we will die.' 13 But Elijah said to her, 'Don’t be afraid! Go ahead and do just what you’ve said, but make a little bread for me first. Then use what’s left to prepare a meal for yourself and your son. 14 For this is what the Lord, the God of Israel, says: There will always be flour and olive oil left in your containers until the time the Lord sends rain and the crops grow again!' 15 So she did as Elijah said, and she and Elijah and her family continued to eat for many days. 16 There was always plenty of flour and olive oil left in the containers, just as the Lord had promised through Elijah."
+  "1 Samuel 15:22": {
+    "KJV": "22 And Samuel said, Hath the LORD as great delight in burnt offerings and sacrifices, as in obeying the voice of the LORD? Behold, to obey is better than sacrifice, and to hearken than the fat of rams.",
+    "NKJV": "22 So Samuel said: “Has the Lord as great delight in burnt offerings and sacrifices, As in obeying the voice of the Lord? Behold, to obey is better than sacrifice, And to heed than the fat of rams.",
+    "NIV": "22 But Samuel replied: “Does the Lord delight in burnt offerings and sacrifices as much as in obeying the Lord? To obey is better than sacrifice, and to heed is better than the fat of rams.",
+    "ESV": "22 And Samuel said, “Has the Lord as great delight in burnt offerings and sacrifices, as in obeying the voice of the Lord? Behold, to obey is better than sacrifice, and to listen than the fat of rams.",
+    "AMP": "22 Samuel said, “Has the Lord as great a delight in burnt offerings and sacrifices As in obedience to the voice of the Lord? Behold, to obey is better than sacrifice, And to heed [is better] than the fat of rams.",
+    "NLT": "22 But Samuel replied, “What is more pleasing to the Lord: your burnt offerings and sacrifices or your obedience to his voice? Listen! Obedience is better than sacrifice, and submission is better than offering the fat of rams."
   },
-  "1 Kings 17:9": {
-    "KJV": "9 Arise, get thee to Zarephath, which belongeth to Zidon, and dwell there: behold, I have commanded a widow woman there to sustain thee.",
-    "NKJV": "9 'Arise, go to Zarephath, which belongs to Sidon, and dwell there. See, I have commanded a widow there to provide for you.'",
-    "NIV": "9 'Go at once to Zarephath in the region of Sidon and stay there. I have directed a widow there to supply you with food.'",
-    "ESV": "9 'Arise, go to Zarephath, which belongs to Sidon, and dwell there. Behold, I have commanded a widow there to feed you.'",
-    "AMP": "9 'Arise, go to Zarephath, which belongs to Sidon, and stay there. Behold, I have commanded a widow there to provide for you.'",
-    "NLT": "9 'Go and live in the village of Zarephath, near the city of Sidon. I have instructed a widow there to feed you.'"
+  "Luke 10:40": {
+    "KJV": "40 But Martha was cumbered about much serving, and came to him, and said, Lord, dost thou not care that my sister hath left me to serve alone? bid her therefore that she help me.",
+    "NKJV": "40 But Martha was distracted with much serving, and she approached Him and said, “Lord, do You not care that my sister has left me to serve alone? Therefore tell her to help me.”",
+    "NIV": "40 But Martha was distracted by all the preparations that had to be made. She came to him and asked, “Lord, don’t you care that my sister has left me to do the work by myself? Tell her to help me!”",
+    "ESV": "40 But Martha was distracted with much serving. And she went up to him and said, “Lord, do you not care that my sister has left me to serve alone? Tell her then to help me.”",
+    "AMP": "40 But Martha [overoccupied with much serving] was distracted with much bustling about, and she came up to Him and said, Lord, is it nothing to You that my sister has left me to serve alone? Tell her then to help me [to lend a hand and do her part]!",
+    "NLT": "40 But Martha was distracted by the big dinner she was preparing. She came to Jesus and said, “Lord, doesn’t it seem unfair to you that my sister just sits here while I do all the work? Tell her to come and help me.”"
   },
-  "1 Kings 17:10-15": {
-    "KJV": "10 So he arose and went to Zarephath. And when he came to the gate of the city, behold, the widow woman was there gathering of sticks: and he called to her, and said, Fetch me, I pray thee, a little water in a vessel, that I may drink. 11 And as she was going to fetch it, he called to her, and said, Bring me, I pray thee, a morsel of bread in thine hand. 12 And she said, As the LORD thy God liveth, I have not a cake, but an handful of meal in a barrel, and a little oil in a cruse: and, behold, I am gathering two sticks, that I may go in and dress it for me and my son, that we may eat it, and die. 13 And Elijah said unto her, Fear not; go and do as thou hast said: but make me thereof a little cake first, and bring it unto me, and after make for thee and for thy son. 14 For thus saith the LORD God of Israel, The barrel of meal shall not waste, neither shall the cruse of oil fail, until the day that the LORD sendeth rain upon the earth. 15 And she went and did according to the saying of Elijah: and she, and he, and her house, did eat many days.",
-    "NKJV": "10 So he arose and went to Zarephath. And when he came to the gate of the city, indeed, a widow was there gathering sticks. And he called to her and said, 'Please bring me a little water in a cup, that I may drink.' 11 And as she was going to get it, he called to her and said, 'Please bring me a morsel of bread in your hand.' 12 So she said, 'As the LORD your God lives, I do not have bread, only a handful of flour in a bin, and a little oil in a jar; and see, I am gathering a couple of sticks that I may go in and prepare it for myself and my son, that we may eat it, and die.' 13 And Elijah said to her, 'Do not fear; go and do as you have said, but make me a small cake from it first, and bring it to me; and afterward make some for yourself and your son. 14 For thus says the LORD God of Israel: \"The bin of flour shall not be used up, nor shall the jar of oil run dry, until the day the LORD sends rain on the earth.\"' 15 So she went and did according to the word of Elijah; and she and he and her household ate for many days.",
-    "NIV": "10 So he went to Zarephath. When he came to the town gate, a widow was there gathering sticks. He called to her and said, 'Would you bring me a little water in a jar so I may have a drink?' 11 As she was going to get it, he called, 'And please bring me a piece of bread.' 12 'As surely as the Lord your God lives,' she replied, 'I don’t have any bread—only a handful of flour in a jar and a little olive oil in a jug. I am gathering a few sticks to take home and make a meal for myself and my son, so that we may eat it—and die.' 13 Elijah said to her, 'Don’t be afraid. Go home and do as you have said. But first make a small loaf of bread for me from what you have and bring it to me, and then make something for yourself and your son. 14 For this is what the Lord, the God of Israel, says: \"The jar of flour will not be used up and the jug of oil will not run dry until the day the Lord sends rain on the land.\"' 15 She went away and did as Elijah had told her. So there was food every day for Elijah and for the woman and her family.",
-    "ESV": "10 So he arose and went to Zarephath. And when he came to the gate of the city, behold, a widow was there gathering sticks. And he called to her and said, 'Bring me a little water in a vessel, that I may drink.' 11 And as she was going to bring it, he called to her and said, 'Bring me a morsel of bread in your hand.' 12 And she said, 'As the Lord your God lives, I have nothing baked, only a handful of flour in a jar and a little oil in a jug. And now I am gathering a couple of sticks that I may go in and prepare it for myself and my son, that we may eat it and die.' 13 And Elijah said to her, 'Do not fear; go and do as you have said. But first make me a little cake of it and bring it to me, and afterward make something for yourself and your son. 14 For thus says the Lord, the God of Israel, \"The jar of flour shall not be spent, and the jug of oil shall not be empty, until the day that the Lord sends rain upon the earth.\"' 15 And she went and did as Elijah said. And she and he and her household ate for many days.",
-    "AMP": "10 So he arose and went to Zarephath. When he came to the gate of the city, behold, a widow was there gathering sticks. He called to her and said, 'Please bring me a little water in a jar, so that I may drink.' 11 As she was going to get it, he called to her and said, 'Please bring me a piece of bread in your hand.' 12 But she said, 'As the Lord your God lives, I have no bread, only a handful of flour in the bowl and a little oil in the jar; and see, I am gathering a few sticks so that I may go in and prepare it for me and my son, so that we may eat it, and die.' 13 Elijah said to her, 'Do not fear; go and do as you have said. Just make me a little cake from it first and bring it to me, and afterward make some for yourself and for your son. 14 For this is what the Lord God of Israel says: \"The bowl of flour shall not be exhausted, nor shall the jar of oil be empty, until the day that the Lord sends rain on the face of the earth.\"' 15 So she went and did as Elijah told her; and she and he and her household ate for many days.",
-    "NLT": "10 So he went to Zarephath. As he arrived at the gates of the village, he saw a widow gathering sticks. He called out to her, 'Please bring me a little water in a cup.' 11 As she was going to get it, he called to her, 'Bring me a bite of bread, too.' 12 But she said, 'I swear by the Lord your God that I don’t have a single piece of bread in the house. And I have only a handful of flour left in the jar and a little cooking oil in the bottom of the jug. I was just gathering a few sticks to cook this last meal for myself and my son, and then we will die.' 13 But Elijah said to her, 'Don’t be afraid! Go ahead and do just what you’ve said, but make a little bread for me first. Then use what’s left to prepare a meal for yourself and your son. 14 For this is what the Lord, the God of Israel, says: There will always be flour and olive oil left in your containers until the time the Lord sends rain and the crops grow again!' 15 So she did as Elijah said, and she and Elijah and her family continued to eat for many days."
+  "Luke 10:41": {
+    "KJV": "41 And Jesus answered and said unto her, Martha, Martha, thou art careful and troubled about many things:",
+    "NKJV": "41 And Jesus answered and said to her, “Martha, Martha, you are worried and troubled about many things;",
+    "NIV": "41 “Martha, Martha,” the Lord answered, “you are worried and upset about many things,",
+    "ESV": "41 But the Lord answered her, “Martha, Martha, you are anxious and troubled about many things,",
+    "AMP": "41 But the Lord replied to her by saying, Martha, Martha, you are anxious and troubled about many things;",
+    "NLT": "41 But the Lord said to her, “My dear Martha, you are worried and upset over all these details!"
   },
-  
- };
+};
 
 
 
@@ -224,62 +206,76 @@ const SundaySchoolApp = () => {
 
 
 const [contentData, setContentData] = useState<ContentData>({
-    lessonDate: "June 21, 2026", // Assuming sequential weekly date following June 14
-    lessonTitle: "GOD CARES",
+    lessonDate: "June 28, 2026", // Sequential weekly date following June 21
+    lessonTitle: "DESTINATION BY PERSONAL CHOICE",
 
     memoryVerse:
-        "casting all care upon Him, for He careth for you. - 1 Pet. 5:7",
-    memoryVerseRef: "1 Peter 5:7",
+        "I call Heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live. - Deut. 30:19",
+    memoryVerseRef: "Deuteronomy 30:19",
 
-    introScriptures: ["Psalm 8:4", "Jeremiah 29:11", "John 3:16"],
-    lessonIntroScriptures: ["Numbers 11:4-6", "Numbers 11:10-15", "Numbers 11:33"],
+    introScriptures: ["Matthew 25:34", "Matthew 25:41"],
+    lessonIntroScriptures: ["Luke 10:38-42", "John 14:6"],
 
     introduction:
-        "It is the assumption of many people that God is a careless figurehead who sits on his exalted throne, watching in enjoyment man and creation twisting themselves to destruction. This is not true because the scriptures prove God to be so careful for man and His domain. Ps 8:4, Jer 29:11, Jn 3:16. He is not the originator of our mess, yet He is so careful even for you regardless of your status.",
+        "Two destinations are spelt out in the scriptures after man's life here on earth. For many people, their conclusion is that no one knows his destination while others believe that God determines the destination. The truth is that God prepared the two destinations (Heaven and Hell) but every man is responsible for the choice that he makes here on earth. Your choice is demonstrated by who you believe and your way of life. Matt. 25:34, 41.",
 
     aims:
-        "To help all men realize and believe that God cares for all.",
+        "To stop a wrong notion and create assurance of salvation.",
 
     objectives:
-        "To achieve concentration of God's care through knowledge. Hos 4:6.",
+        "To provoke every man to make the right choice and tarry in it.",
 
     lessonIntro:
-        "God sent Prophet Elijah to save the family of a dying widow about eighty (80) miles away from Samaria His choice land. Although a heathen (unbeliever), without a relationship with God, yet He reached out to rescue her, proving His care for all.",
+        "A woman received Jesus into her home but was too busy to be with him or listen to him. Her sister Mary took advantage of his presence, left every other business and listened at his feet on what it takes and how to get to heaven from the one who is the Way, Truth and Life. Jn. 14:6. Martha's displeasure and Jesus' response indicates that each person makes the choice of his destination.",
 
     lessonPoints: [
         {
-            title: "A COMMANDMENT OF HELP vs 9:",
+            title: "THE CHOICE OF THE SISTERS:",
             content:
-                "The same way God commanded Elijah to this widow, He has for you. Until we recognize and relate with our Elijah, we may not experience a tangible change in our circumstance and thereby thinking that God doesn't care. Your help has come.",
-            scriptures: ["1 Kings 17:9"], // Corresponds to 'vs 10' referenced in text
+                "Martha chose service but Mary chose Jesus. Be sure that you choose Jesus. Be sure that your destination will be Heaven. Jn. 3:16, Rom. 6:23.",
+            scriptures: ["John 3:16", "Romans 6:23"],
             subPoints: [],
         },
         {
-            title: "NO DISTANCE, NO BARRIER vs 9:",
+            title: "JESUS MADE REDUNDANT: Vs 40",
             content:
-                "There is no place too far for God to save, neither is there any race nor person that God is not willing to save. Luke 19:10. Prophet Elijah was commanded to go and save a widow about eighty miles away from Samaria. There is no barrier with God but with the individual that God determines to save. One can be the barrier to himself by despising or resisting His help.",
-            scriptures: ["1 Kings 17:9","Luke 19:10"],
+                "She received Jesus into her home and left him all to himself as though he was interested in other things. His business is not food or luxury but to save mankind. Lk. 19:10, Jn. 9:4. This is the state of many people as they receive Jesus but abandon him as a spare tire. You can't be saved except He is your Lord and Saviour. Verse 40.",
+            scriptures: ["Luke 10:40", "Luke 19:10", "John 9:4"],
             subPoints: [],
         },
         {
-            title: "THE INDIVIDUAL'S PART vs 10-15:",
+            title: "NOTHING TAKES HIS PLACE: Vs 42",
             content:
-                "God has done His part by sending His agent to help you as His measure of care, and you have to play your part to activate the help. John 3:16 - God sent... you believe... if not, the mission cannot be accomplished. This widow believed and sowed into the life of Prophet Elijah and was saved. Don't sit back and blame God for not caring, but walk to activate the care that's already provided. Your faith, obedience, and care for God's instrument of salvation will activate your miracle.",
-            scriptures: ["1 Kings 17:10-15"],
+                "A good number of people think that their many unguided activities for God or toward humanity will take them to heaven but it's only a mistake. Prophet Samuel told king Saul that to obey God is better than bringing him sacrifices. 1 Sam. 15:22. Martha was busy with activities instead of listening to Jesus and He told her indirectly that her choice was not good. Yield to Jesus now because nothing can take his place. Verse 41.",
+            scriptures: ["Luke 10:41", "1 Samuel 15:22"],
+            subPoints: [],
+        },
+        {
+            title: "UNNECESSARY DEMAND: Vs 40",
+            content:
+                "Martha asked Jesus to make her sister leave him alone and join her in service but the request was turned down. It is His will to save the lost. He won't answer prayers outside His will.",
+            scriptures: ["Luke 10:42"],
+            subPoints: [],
+        },
+        {
+            title: "YOUR CHOICE IS FAST: Vs 42",
+            content:
+                "If you have chosen Jesus and heaven, no man or Satan can change that but you. Don't allow anything to pressure you to let go of Christ because that means losing heaven. Verse 42.",
+            scriptures: ["Luke 10:42"],
             subPoints: [],
         },
     ],
 
     conclusion:
-        "God cares even about the smallest things on earth, how much more man that He has made in His own image. LK12:6-7. Believe, receive and be well.",
+        "Where you choose will be your destination. Choose Jesus and heaven now.",
 
-    conclusionScriptures: ["Luke 12:6-7"],
+    conclusionScriptures: [],
 
-    // Generated dynamically to match the exact context and tone of the typed lesson
+    // Scripturally grounded faith declarations designed to build knowledge and encourage the reader
     prayerPoints: [
-        "Lord, I throw off every heavy weight of worry and anchor my heart in the absolute truth that You see me, You know me, and You deeply care for me!",
-        "Father, I declare that no distance is too far and no barrier is too high for Your saving hand. I receive the divine help and strategic relationships sent to lift my life today!",
-        "Oh Lord, stir up a dynamic faith within me! I step out of passive waiting into bold obedience, knowing that my faith activates the supernatural breakthroughs You have already provided!"
+        "Lord, I throw off the weight of empty religious routines and anchor my soul in a real, life-giving relationship with Jesus!",
+        "Father, remove every distraction that makes Your presence redundant in my life; I declare that nothing will ever take Your place!",
+        "Oh Lord, give me the spiritual backbone to stand firm in my choice for salvation. I refuse to let any pressure or compromise rob me of my heavenly destination!"
     ],
 });
 
@@ -623,7 +619,7 @@ const [contentData, setContentData] = useState<ContentData>({
                             Sunday School Lesson
                         </h1>
                         <p className="text-xl opacity-80">
-                            GOD CARES
+                            DESTINATION BY PERSONAL CHOICE
                         </p>
                     </div>
                     <div className="grid md:grid-cols-2 gap-6">
@@ -875,8 +871,8 @@ const [contentData, setContentData] = useState<ContentData>({
                                             rows={2}
                                         />
                                     ) : (
-                                        <blockquote className="text-xl italic mb-4">
-                                            "{contentData.memoryVerse}"
+                                        <blockquote className="text-xl italic mb-4 bold-2">
+                                            {contentData.memoryVerse}
                                         </blockquote>
                                     )}
                                     <button
@@ -893,19 +889,19 @@ const [contentData, setContentData] = useState<ContentData>({
                                 </div>
                                 <div>
                                     <h3 className="text-2xl font-bold mb-3">
-                                        Text: 1 Kings 17:8-16
+                                        Text: Luke 10:38-42
                                     </h3>
                                     <div className="flex gap-2 flex-wrap">
                                         <button
                                             onClick={() =>
                                                 showBibleVersions(
-                                                    "1 Kings 17:8-16"
+                                                    "Luke 10:38-42"
                                                 )
                                             }
                                             className="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 mt-2 rounded-lg transition flex items-center gap-2 text-sm"
                                         >
                                         <BookOpen size={16} />
-                                            Read 1 Kings 17:8-16
+                                            Read Luke 10:38-42
                                         </button>
                                        
 
@@ -938,38 +934,28 @@ const [contentData, setContentData] = useState<ContentData>({
                                                 <button
                                                 onClick={() =>
                                                     showBibleVersions(
-                                                        "Psalm 8:4"
+                                                        "Matthew 25:34"
                                                     )
                                                 }
                                             className="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 mt-2 rounded-lg transition flex items-center gap-2 text-sm"
                         
                                             >
                                             <BookOpen size={16} />
-                                                Psalm 8:4
+                                                Matthew 25:34
                                             </button>
 
                                             <button
                                             onClick={() =>
                                                 showBibleVersions(
-                                                    "Jeremiah 29:11"
+                                                    "Matthew 25:41"
                                                 )
                                             }
                                          className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 mt-2 rounded-lg transition flex items-center gap-2 text-sm"
                                         >
                                             <BookOpen size={16} />
-                                                Jeremiah 29:11
+                                                Matthew 25:41
                                             </button>
-                                            <button
-                                            onClick={() =>
-                                                showBibleVersions(
-                                                    "John 3:16"
-                                                )
-                                            }
-                                         className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 mt-2 rounded-lg transition flex items-center gap-2 text-sm"
-                                        >
-                                            <BookOpen size={16} />
-                                                John 316
-                                            </button>
+                                    
                                             </div>
                                             
                                         </p>
@@ -1087,7 +1073,7 @@ const [contentData, setContentData] = useState<ContentData>({
                                 ) : (
                                     <p className="leading-relaxed mb-4">
                                         {contentData.lessonIntro}
-                                        {/* <div className="mt-4 flex flex-wrap gap-2">
+                                        <div className="mt-4 flex flex-wrap gap-2">
                                             {contentData.lessonIntroScriptures.map(
                                                 (scripture) => (
                                                     <button
@@ -1105,7 +1091,7 @@ const [contentData, setContentData] = useState<ContentData>({
                                                 )
                                             )}
                                     
-                                        </div> */}
+                                        </div>
                                         
                                     </p>
                                     
